@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jost", sans-serif;
+
+}
+ul li{
+list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+
+nav{
+    background-color: #FFFFFF;
+    width: 1920px;
+    height: 100px;
+
+}
+
+#navbarSupportedContent ul li a {
+    display: flex;
+    font-weight: 400;
+    font-size: 16px;
+    color: #101010;
+   
+}
+#navbarSupportedContent ul li  {
+   margin: 0 30px;
+   
+}
+.d-flex button{
+    padding: 25px;
+}
+.d-flex button{
+    padding: 15px 32px;
+    background-color: #FF6B00;
+    border: 2px solid #FF6B00;
+    border-radius: 6px;
+}
+.d-flex button:hover{
+    background-color: transparent;
+}
+.d-flex button a{
+    color: #FFFFFF;
+}
+.d-flex button a:hover{
+    
+color: #FF6B00 ;
+}
+/* =====Banner Part Start ==== */
+
+.container{
+    display: flex;
+    gap: 37px;
+   width: 100%;
+ 
+}
+
+.bannerLeft h6{
+padding-top: 192px;
+padding-bottom: 10px;
+color: black;
+}
+.bannerLeft h2{
+    color: black;
+    font-weight: 700;
+    font-size: 70px;
+    line-height: 95px;
+    padding-bottom: 46px;
+}
+.bannerLeft p{
+    width: 649px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30.6px;
+    color: #606060;
+}
+.bannerLeft button{
+    padding: 15px 32px;
+    background-color: #FF6B00;
+    border: 2px solid #FF6B00;
+    border-radius: 6px;
+}
+.bannerLeft button:hover{
+    background-color: transparent;
+}
+.bannerLeft button a{
+    padding: 15px,32px;
+    color: #FFFFFF;
+}
+.bannerLeft button a:hover{
+    color: #FF6B00;
+
+}
+#aboutMe{
+    padding-top: 128px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====Banner Part End ==== */
