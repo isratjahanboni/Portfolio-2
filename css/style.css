@@ -199,126 +199,104 @@ margin-bottom: 20px;
 
 /* =======My Service Part Start====== */
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 .services {
     width: 100%;
     padding: 60px 8%;
     text-align: center;
-    font-family: Arial, sans-serif;
+}
+.sevics{
+    padding-top: 125px;
+}
+.sevics h1 {
+    font-weight: 700;
+    font-size: 44px;
+    color: #101010;
+
 }
 
-.subtitle {
-    font-size: 13px;
-    margin-bottom: 12px;
-    color: #555;
-}
-
-.services h1 {
-    font-size: 30px;
-    color: #263d59;
-    margin-bottom: 45px;
-}
-
-.service-container {
+.containers {
+    padding-top: 50px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 30px 15px;
+    gap: 30px ;
+    text-align: center;
+}
+.cardOne h3 {
+    font-size:22px;
+    color: #101010;
+    padding-top: 25px;
+    font-weight: 500;
+}
+.cardOne p {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 25px;
+    color:#757575;
+    padding-top: 13px;
+    width: 250px;
+    margin-left: 30px;
 }
 
-.service-box {
-    padding: 25px 15px;
-    border: 1px solid #eeeeee;
+.cardOne{
+    width: 312px;
+    height: 303px;
+    border: 1px solid #FFE2D1;
     text-align: center;
     transition: 0.3s;
 }
+.cardOne img{
+    padding-top: 46px;
+}
 
-.service-box:hover {
+.cardOne:hover {
     box-shadow: 0 5px 20px #FFF5EF;
+    background-color: #FFF5EF;
     transform: translateY(-5px);
 }
-
-.icon {
-    font-size: 35px;
-    color: #c78b62;
-    margin-bottom: 15px;
-}
-
-.service-box h3 {
-    font-size: 17px;
-    color: #222;
-    margin-bottom: 12px;
-}
-
-.service-box p {
-    font-size: 12px;
-    line-height: 1.8;
-    color: #777;
-}
-
-@media (max-width: 768px) {
-    .service-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 /* =======My Service Part End====== */
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-.exppera{
+/* <!-- ==========Resume Part Start ========= --> */
+.resumePart{
     text-align: center;
-    color: #757575;
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 30px;
-    width: 910px;
-    margin: 0 auto;
-    padding-top: 30px;
-    padding-bottom: 50px;
+    padding: 60px 8%;
+    width: 100%;
 }
+.resume{
+    text-align: center;
+}
+
+
+
+
+/* <!-- ==========Resume Part End ========= --> */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
