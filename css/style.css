@@ -215,7 +215,7 @@ margin-bottom: 20px;
 
 }
 
-.containers {
+.container {
     padding-top: 50px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -260,16 +260,52 @@ margin-bottom: 20px;
 
 
 /* <!-- ==========Resume Part Start ========= --> */
-.resumePart{
-    text-align: center;
-    padding: 60px 8%;
-    width: 100%;
+#resumePart{
+    background-image: url(../images/Resume.png);
+  
 }
 .resume{
     text-align: center;
+    padding-top: 68px;
+}
+.din{
+    display: flex;
+}
+.resume h3{
+    font-weight: 700;
+    font-size: 44px;
+    color: #101010;
+}
+.container{
+    padding-top: 96px;
 }
 
+.card{
+  
+    width: 424px;
+    height: 195px;
+    background-color: #FFFFFF;
 
+}
+.card h4{
+    padding: 25px 42px;
+    font-weight: 500;
+    font-size: 21px;
+    color: #000000;
+}
+.uli{
+    font-weight: 400;
+    font-size: 16px;
+    color: #757575;
+    padding: 0 42px;
+
+}
+.hen{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    padding: 0 42px;
+}
 
 
 /* <!-- ==========Resume Part End ========= --> */
